@@ -1,0 +1,88 @@
+{
+  "name": "English Volunteer Platform Dev Container",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "forwardPorts": [
+    3000,
+    4173,
+    4000,
+    5000,
+    5001,
+    8080,
+    8085,
+    9000,
+    9099,
+    9199,
+    4500,
+    4400,
+    9150
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "Front-End: Lite / Dev Web Server",
+      "onAutoForward": "openPreview"
+    },
+    "4173": {
+      "label": "Front-End: Vite Preview (SSG Build)",
+      "onAutoForward": "notify"
+    },
+    "4000": {
+      "label": "Firebase Emulator Suite Control Panel",
+      "onAutoForward": "silent"
+    },
+    "5000": {
+      "label": "Firebase Hosting Emulator Target",
+      "onAutoForward": "silent"
+    },
+    "5001": {
+      "label": "Firebase Cloud Functions",
+      "onAutoForward": "silent"
+    },
+    "8080": {
+      "label": "Firebase Cloud Firestore",
+      "onAutoForward": "silent"
+    },
+    "8085": {
+      "label": "Firebase Pub/Sub Message Bus",
+      "onAutoForward": "silent"
+    },
+    "9000": {
+      "label": "Firebase Realtime Database Port",
+      "onAutoForward": "silent"
+    },
+    "9099": {
+      "label": "Firebase Local Auth Provider",
+      "onAutoForward": "silent"
+    },
+    "9199": {
+      "label": "Firebase Local Storage Bucket",
+      "onAutoForward": "silent"
+    },
+    "4500": {
+      "label": "Emulator Hub",
+      "onAutoForward": "silent"
+    },
+    "4400": {
+      "label": "Emulator Hub API",
+      "onAutoForward": "silent"
+    },
+    "9150": {
+      "label": "Emulator Reserved",
+      "onAutoForward": "notify"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "editor.formatOnSave": true
+      },
+      "extensions": [
+        "Vue.volar",
+        "dbaeumer.vscode-eslint",
+        "bradlc.vscode-tailwindcss"
+      ]
+    }
+  },
+  "postCreateCommand": "npm install"
+}

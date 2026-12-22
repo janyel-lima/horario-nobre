@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecionando — Horário Nobre Podcast</title>
+    <meta name="robots" content="noindex" />
+    <script>
+      (function () {
+        var base = "/";
+        var path = window.location.pathname || '/';
+        var search = window.location.search || '';
+        var hash = window.location.hash || '';
+        try {
+          if (path.indexOf(base) === 0) {
+            var relative = '/' + path.slice(base.length).replace(/^\/+/, '');
+            sessionStorage.setItem('hn_gh_pages_redirect', relative + search + hash);
+          } else {
+            sessionStorage.setItem('hn_gh_pages_redirect', path + search + hash);
+          }
+        } catch (e) {}
+        window.location.replace(base);
+      })();
+    </script>
+  </head>
+  <body style="background:#090A0D;color:#F4F1EA;font-family:sans-serif;padding:2rem;">
+    <p>Carregando Horário Nobre Podcast…</p>
+  </body>
+</html>
