@@ -16,7 +16,7 @@
   "node_modules/@unhead/vue/dist/client.mjs": [],
   "node_modules/@unhead/vue/dist/shared/vue.BT5UveGE.mjs": [],
   "node_modules/@unhead/vue/dist/shared/vue.CRUyf2JW.mjs": [
-    "/horario-nobre/assets/vue.CRUyf2JW-ngs9WRHe.js"
+    "/horario-nobre/assets/vue.CRUyf2JW-Bqsn8qmw.js"
   ],
   "node_modules/@vue/reactivity/dist/reactivity.esm-bundler.js": [],
   "node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js": [],
@@ -31,144 +31,147 @@
   "node_modules/lucide-vue-next/dist/esm/createLucideIcon.js": [],
   "node_modules/lucide-vue-next/dist/esm/defaultAttributes.js": [],
   "node_modules/lucide-vue-next/dist/esm/icons/activity.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/arrow-down-up.js": [
-    "/horario-nobre/assets/EpisodesPage-DHUrYc0-.js"
+    "/horario-nobre/assets/EpisodesPage-BDZ4szeb.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/arrow-left.js": [
-    "/horario-nobre/assets/arrow-left-BHTAWWY3.js"
+    "/horario-nobre/assets/arrow-left-DfUGt5X-.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/arrow-right.js": [
-    "/horario-nobre/assets/arrow-right-BkNvy-xB.js"
+    "/horario-nobre/assets/arrow-right-D3b_mpZq.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/arrow-up-right.js": [
-    "/horario-nobre/assets/EpisodeCard-nkB5_Dq6.js"
+    "/horario-nobre/assets/EpisodeCard-BoMrXEyI.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/arrow-up.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/bell.js": [],
   "node_modules/lucide-vue-next/dist/esm/icons/check.js": [],
   "node_modules/lucide-vue-next/dist/esm/icons/chevron-down.js": [
-    "/horario-nobre/assets/chevron-down-CAYQT8LW.js"
+    "/horario-nobre/assets/chevron-down-Cnq0hzle.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/chevron-left.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/chevron-right.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/chevron-up.js": [
-    "/horario-nobre/assets/search-BLLAMWr0.js"
+    "/horario-nobre/assets/search-C-rstN2E.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/circle-alert.js": [],
   "node_modules/lucide-vue-next/dist/esm/icons/circle-check.js": [],
   "node_modules/lucide-vue-next/dist/esm/icons/clock.js": [
-    "/horario-nobre/assets/clock-BzcRwVHE.js"
+    "/horario-nobre/assets/clock-DTw8A0t_.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/cloud-upload.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/compass.js": [],
   "node_modules/lucide-vue-next/dist/esm/icons/copy.js": [],
   "node_modules/lucide-vue-next/dist/esm/icons/download.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/external-link.js": [],
+  "node_modules/lucide-vue-next/dist/esm/icons/film.js": [
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
+  ],
   "node_modules/lucide-vue-next/dist/esm/icons/funnel.js": [
-    "/horario-nobre/assets/EpisodesPage-DHUrYc0-.js"
+    "/horario-nobre/assets/EpisodesPage-BDZ4szeb.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/house.js": [
-    "/horario-nobre/assets/NotFoundPage-Cthl8Usa.js"
+    "/horario-nobre/assets/NotFoundPage-Bw3vUpO2.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/inbox.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/instagram.js": [
-    "/horario-nobre/assets/instagram-DWyDGsvM.js"
+    "/horario-nobre/assets/instagram-BVTPBtUR.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/key-round.js": [
-    "/horario-nobre/assets/AdminLoginPage-D7X1yemP.js"
+    "/horario-nobre/assets/AdminLoginPage-Rluxvc3I.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/layers.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/link-2.js": [
-    "/horario-nobre/assets/link-2-CARvvlhZ.js"
+    "/horario-nobre/assets/link-2-DuPWUfur.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/loader-circle.js": [],
   "node_modules/lucide-vue-next/dist/esm/icons/lock.js": [
-    "/horario-nobre/assets/AdminLoginPage-D7X1yemP.js"
+    "/horario-nobre/assets/AdminLoginPage-Rluxvc3I.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/log-in.js": [
-    "/horario-nobre/assets/AdminLoginPage-D7X1yemP.js"
+    "/horario-nobre/assets/AdminLoginPage-Rluxvc3I.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/log-out.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/mail.js": [
-    "/horario-nobre/assets/mail-SJeSUS0v.js"
+    "/horario-nobre/assets/mail-rrUcVrbO.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/megaphone.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/menu.js": [],
   "node_modules/lucide-vue-next/dist/esm/icons/message-circle.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/message-square-plus.js": [],
   "node_modules/lucide-vue-next/dist/esm/icons/mic-vocal.js": [
-    "/horario-nobre/assets/HomePage-C0bRHxgx.js"
+    "/horario-nobre/assets/HomePage-Bb9K_27f.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/pen-line.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/play.js": [
-    "/horario-nobre/assets/play-DmHZ4n0a.js"
+    "/horario-nobre/assets/play-RlQxtBvw.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/plus.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/refresh-cw.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/rotate-ccw.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/save.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/search.js": [
-    "/horario-nobre/assets/search-BLLAMWr0.js"
+    "/horario-nobre/assets/search-C-rstN2E.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/send.js": [],
   "node_modules/lucide-vue-next/dist/esm/icons/shield-check.js": [
-    "/horario-nobre/assets/shield-check-eCqE7spw.js"
+    "/horario-nobre/assets/shield-check-CSfYXVO4.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/sparkles.js": [
-    "/horario-nobre/assets/sparkles-D15UFhm4.js"
+    "/horario-nobre/assets/sparkles-BVn_n0Dx.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/star.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/trash-2.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/trending-up.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/triangle-alert.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/users.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/video.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/wifi.js": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "node_modules/lucide-vue-next/dist/esm/icons/x.js": [],
   "node_modules/lucide-vue-next/dist/esm/icons/youtube.js": [],
@@ -206,18 +209,18 @@
   "src/components/ConsentBanner.vue": [],
   "src/components/ConsentBanner.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/EpisodeCard.vue": [
-    "/horario-nobre/assets/EpisodeCard-nkB5_Dq6.js"
+    "/horario-nobre/assets/EpisodeCard-BoMrXEyI.js"
   ],
   "src/components/EpisodeCard.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/EpisodeCard-nkB5_Dq6.js"
+    "/horario-nobre/assets/EpisodeCard-BoMrXEyI.js"
   ],
   "src/components/InAppBrowserBanner.vue": [],
   "src/components/InAppBrowserBanner.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/LiteYouTubePlayer.vue": [
-    "/horario-nobre/assets/LiteYouTubePlayer-DGOl_-rk.js"
+    "/horario-nobre/assets/LiteYouTubePlayer-C2e_ePbl.js"
   ],
   "src/components/LiteYouTubePlayer.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/LiteYouTubePlayer-DGOl_-rk.js"
+    "/horario-nobre/assets/LiteYouTubePlayer-C2e_ePbl.js"
   ],
   "src/components/MobileStickyCtaBar.vue": [],
   "src/components/MobileStickyCtaBar.vue?vue&type=script&setup=true&lang.ts": [],
@@ -234,36 +237,36 @@
   "src/components/VipLeadForm.vue": [],
   "src/components/VipLeadForm.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/ViralClipsCarousel.vue": [
-    "/horario-nobre/assets/ViralClipsCarousel-BtITHsNN.js"
+    "/horario-nobre/assets/ViralClipsCarousel-Bam8NVEj.js"
   ],
   "src/components/ViralClipsCarousel.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/ViralClipsCarousel-BtITHsNN.js"
+    "/horario-nobre/assets/ViralClipsCarousel-Bam8NVEj.js"
   ],
   "src/components/YouTubeAppButton.vue": [],
   "src/components/YouTubeAppButton.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/admin/AdminCatalogManager.vue": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/components/admin/AdminCatalogManager.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/components/admin/AdminLeadsManager.vue": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/components/admin/AdminLeadsManager.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/components/admin/AdminTicketsManager.vue": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/components/admin/AdminTicketsManager.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/components/admin/AdminUtmBuilder.vue": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/components/admin/AdminUtmBuilder.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/composables/useAdLandingMode.ts": [],
   "src/composables/useAnalytics.ts": [],
@@ -271,7 +274,7 @@
   "src/composables/useConsent.ts": [],
   "src/composables/useInAppBrowser.ts": [],
   "src/composables/useSeo.ts": [
-    "/horario-nobre/assets/useSeo-D1TiBsI4.js"
+    "/horario-nobre/assets/useSeo-BlNh96Xl.js"
   ],
   "src/config/brand.ts": [],
   "src/data/catalog.ts": [],
@@ -280,75 +283,75 @@
   "src/index.css": [],
   "src/main.ts": [],
   "src/pages/AdminDashboardPage.vue": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/pages/AdminDashboardPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/pages/AdminLoginPage.vue": [
-    "/horario-nobre/assets/AdminLoginPage-D7X1yemP.js"
+    "/horario-nobre/assets/AdminLoginPage-Rluxvc3I.js"
   ],
   "src/pages/AdminLoginPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/AdminLoginPage-D7X1yemP.js"
+    "/horario-nobre/assets/AdminLoginPage-Rluxvc3I.js"
   ],
   "src/pages/ContactPage.vue": [
-    "/horario-nobre/assets/ContactPage-CBsHgC93.js"
+    "/horario-nobre/assets/ContactPage-D2_RWb9z.js"
   ],
   "src/pages/ContactPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/ContactPage-CBsHgC93.js"
+    "/horario-nobre/assets/ContactPage-D2_RWb9z.js"
   ],
   "src/pages/EpisodeDetailPage.vue": [
-    "/horario-nobre/assets/EpisodeDetailPage-Cqjmj-CF.js"
+    "/horario-nobre/assets/EpisodeDetailPage-CBCGQG68.js"
   ],
   "src/pages/EpisodeDetailPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/EpisodeDetailPage-Cqjmj-CF.js"
+    "/horario-nobre/assets/EpisodeDetailPage-CBCGQG68.js"
   ],
   "src/pages/EpisodesPage.vue": [
-    "/horario-nobre/assets/EpisodesPage-DHUrYc0-.js"
+    "/horario-nobre/assets/EpisodesPage-BDZ4szeb.js"
   ],
   "src/pages/EpisodesPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/EpisodesPage-DHUrYc0-.js"
+    "/horario-nobre/assets/EpisodesPage-BDZ4szeb.js"
   ],
   "src/pages/HomePage.vue": [
-    "/horario-nobre/assets/HomePage-C0bRHxgx.js"
+    "/horario-nobre/assets/HomePage-Bb9K_27f.js"
   ],
   "src/pages/HomePage.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/HomePage-C0bRHxgx.js"
+    "/horario-nobre/assets/HomePage-Bb9K_27f.js"
   ],
   "src/pages/MediaKitPage.vue": [
-    "/horario-nobre/assets/MediaKitPage-C4Yz6rLV.js"
+    "/horario-nobre/assets/MediaKitPage-DWgvnlji.js"
   ],
   "src/pages/MediaKitPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/MediaKitPage-C4Yz6rLV.js"
+    "/horario-nobre/assets/MediaKitPage-DWgvnlji.js"
   ],
   "src/pages/NotFoundPage.vue": [
-    "/horario-nobre/assets/NotFoundPage-Cthl8Usa.js"
+    "/horario-nobre/assets/NotFoundPage-Bw3vUpO2.js"
   ],
   "src/pages/NotFoundPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/NotFoundPage-Cthl8Usa.js"
+    "/horario-nobre/assets/NotFoundPage-Bw3vUpO2.js"
   ],
   "src/pages/PrivacyPage.vue": [
-    "/horario-nobre/assets/PrivacyPage-B8FHzrW5.js"
+    "/horario-nobre/assets/PrivacyPage-DlZEewKN.js"
   ],
   "src/pages/PrivacyPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/PrivacyPage-B8FHzrW5.js"
+    "/horario-nobre/assets/PrivacyPage-DlZEewKN.js"
   ],
   "src/pages/ThankYouPage.vue": [
-    "/horario-nobre/assets/ThankYouPage-BrgMl_2x.js"
+    "/horario-nobre/assets/ThankYouPage-CzTci0Iq.js"
   ],
   "src/pages/ThankYouPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/ThankYouPage-BrgMl_2x.js"
+    "/horario-nobre/assets/ThankYouPage-CzTci0Iq.js"
   ],
   "src/pages/VipLandingPage.vue": [
-    "/horario-nobre/assets/VipLandingPage-D_MLO0KR.js"
+    "/horario-nobre/assets/VipLandingPage-CZNEaOTf.js"
   ],
   "src/pages/VipLandingPage.vue?vue&type=script&setup=true&lang.ts": [
-    "/horario-nobre/assets/VipLandingPage-D_MLO0KR.js"
+    "/horario-nobre/assets/VipLandingPage-CZNEaOTf.js"
   ],
   "src/router/index.ts": [],
   "src/services/adPixels.ts": [],
   "src/services/adminFeedSyncService.ts": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/services/catalogService.ts": [],
   "src/services/firebase.ts": [],
@@ -357,19 +360,20 @@
   "src/stores/catalog.ts": [],
   "src/stores/podcast.ts": [],
   "src/utils/adminCatalogFilters.ts": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
+  "src/utils/catalogCounters.ts": [],
   "src/utils/clipsFeedParser.ts": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/utils/security.ts": [],
   "src/utils/utmBuilder.ts": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/utils/youtubeInitialDataParser.ts": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ],
   "src/utils/youtubeXmlParser.ts": [
-    "/horario-nobre/assets/AdminDashboardPage-2udk7x4B.js"
+    "/horario-nobre/assets/AdminDashboardPage-BI3uZ2Jn.js"
   ]
 }
